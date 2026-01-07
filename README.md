@@ -1,6 +1,6 @@
 # Payments UI
 
-Next.js interface for the enterprise payment processing system. This repository is automatically cloned when opening the [payments-api](https://github.com/YOUR_USERNAME/payments-api) repository in Ona/Gitpod.
+Next.js interface for the enterprise payment processing system. This repository is automatically cloned when opening the [payments-api](https://github.com/GMorcosEE/payments-api) repository in Ona/Gitpod.
 
 ## Overview
 
@@ -42,7 +42,7 @@ The UI will be available at `http://localhost:3000`.
 
 This repository is designed to work as part of a multi-repo setup:
 
-1. Open [payments-api](https://github.com/YOUR_USERNAME/payments-api) in Ona/Gitpod
+1. Open [payments-api](https://github.com/GMorcosEE/payments-api) in Ona/Gitpod
 2. This repo is automatically cloned to `/workspaces/payments-ui`
 3. Dependencies are installed via automations
 4. UI starts automatically with the full system
@@ -93,14 +93,14 @@ app/
 
 ## Related Repositories
 
-- **[payments-api](https://github.com/YOUR_USERNAME/payments-api)** - Main orchestrator repository
-- **[recon-worker](https://github.com/YOUR_USERNAME/recon-worker)** - Background reconciliation worker
+- **[payments-api](https://github.com/GMorcosEE/payments-api)** - Main orchestrator repository
+- **[recon-worker](https://github.com/GMorcosEE/recon-worker)** - Background reconciliation worker
 
 ## Getting Started
 
 **Don't clone this repo directly!** Instead:
 
-1. Open [payments-api](https://github.com/YOUR_USERNAME/payments-api) in Ona/Gitpod
+1. Open [payments-api](https://github.com/GMorcosEE/payments-api) in Ona/Gitpod
 2. The devcontainer will automatically clone this repo
 3. All services will start together
 4. Access the UI at the provided preview URL
